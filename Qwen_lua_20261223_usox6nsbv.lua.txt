@@ -1,0 +1,520 @@
+local G2L={}
+G2L["1"]=Instance.new("ScreenGui",game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));G2L["1"].Name="ssp";G2L["1"].ZIndexBehavior=Enum.ZIndexBehavior.Sibling;G2L["1"].ResetOnSpawn=false
+G2L["2"]=Instance.new("Frame",G2L["1"]);G2L["2"].BorderSizePixel=0;G2L["2"].BackgroundColor3=Color3.fromRGB(53,53,53);G2L["2"].Size=UDim2.new(0,500,0,20);G2L["2"].BorderColor3=Color3.fromRGB(0,0,0);G2L["2"].Name="main"
+G2L["3"]=Instance.new("Frame",G2L["2"]);G2L["3"].BorderSizePixel=0;G2L["3"].BackgroundColor3=Color3.fromRGB(46,46,46);G2L["3"].Size=UDim2.new(0,500,0,325);G2L["3"].Position=UDim2.new(0,0,0,21);G2L["3"].BorderColor3=Color3.fromRGB(0,0,0);G2L["3"].Name="content"
+G2L["4"]=Instance.new("TextButton",G2L["3"]);G2L["4"].TextColor3=Color3.fromRGB(255,255,255);G2L["4"].BackgroundTransparency=1;G2L["4"].Size=UDim2.new(0.5,0,-0.00198,20);G2L["4"].Text="Executor";G2L["4"].Name="Executor";G2L["4"].Position=UDim2.new(0,0,0.00662,0)
+G2L["6"]=Instance.new("TextButton",G2L["3"]);G2L["6"].TextColor3=Color3.fromRGB(255,255,255);G2L["6"].BackgroundTransparency=1;G2L["6"].Size=UDim2.new(0.5,0,-0.00198,20);G2L["6"].Text="Console";G2L["6"].Name="Console";G2L["6"].Position=UDim2.new(0.5,0,0.00662,0)
+G2L["8"]=Instance.new("Frame",G2L["3"]);G2L["8"].BorderSizePixel=0;G2L["8"].BackgroundColor3=Color3.fromRGB(37,37,37);G2L["8"].Size=UDim2.new(1.062,-32,0.80876,20);G2L["8"].Position=UDim2.new(0,0,0.062,0);G2L["8"].BorderColor3=Color3.fromRGB(0,0,0);G2L["8"].Name="executor"
+G2L["9"]=Instance.new("TextButton",G2L["8"]);G2L["9"].TextColor3=Color3.fromRGB(255,255,255);G2L["9"].BackgroundTransparency=1;G2L["9"].Size=UDim2.new(0.4,-32,0.00436,20);G2L["9"].Text="Execute";G2L["9"].Name="exe";G2L["9"].Position=UDim2.new(-0.01075,0,0.99949,0)
+G2L["b"]=Instance.new("TextButton",G2L["8"]);G2L["b"].TextColor3=Color3.fromRGB(255,255,255);G2L["b"].BackgroundTransparency=1;G2L["b"].Size=UDim2.new(0.4,-32,0.00436,20);G2L["b"].Text="Execute & Console";G2L["b"].Name="enc";G2L["b"].Position=UDim2.new(0.30725,0,0.99949,0)
+G2L["d"]=Instance.new("TextButton",G2L["8"]);G2L["d"].TextColor3=Color3.fromRGB(255,255,255);G2L["d"].BackgroundTransparency=1;G2L["d"].Size=UDim2.new(0.4,-32,0.00436,20);G2L["d"].Text="Clear";G2L["d"].Name="cls";G2L["d"].Position=UDim2.new(0.65725,0,0.99949,0)
+G2L["clip"]=Instance.new("Frame",G2L["8"]);G2L["clip"].Active=false;G2L["clip"].BorderSizePixel=0;G2L["clip"].BackgroundTransparency=1;G2L["clip"].ClipsDescendants=true;G2L["clip"].Size=UDim2.new(0,498,0,265);G2L["clip"].Position=UDim2.new(0,0,0,0);G2L["clip"].Name="codeClip"
+G2L["f"]=Instance.new("TextBox",G2L["clip"]);G2L["f"].TextXAlignment=Enum.TextXAlignment.Left;G2L["f"].BorderSizePixel=0;G2L["f"].TextWrapped=true;G2L["f"].TextTransparency=1;G2L["f"].TextSize=14;G2L["f"].TextColor3=Color3.fromRGB(255,255,255);G2L["f"].TextYAlignment=Enum.TextYAlignment.Top;G2L["f"].BackgroundColor3=Color3.fromRGB(255,255,255);G2L["f"].FontFace=Font.new("rbxasset://fonts/families/Inconsolata.json",Enum.FontWeight.Regular,Enum.FontStyle.Normal);G2L["f"].MultiLine=true;G2L["f"].ClearTextOnFocus=false;G2L["f"].AutomaticSize=Enum.AutomaticSize.Y;G2L["f"].Size=UDim2.new(0,460,0,0);G2L["f"].Position=UDim2.new(0.07615,0,0,0);G2L["f"].BorderColor3=Color3.fromRGB(0,0,0);G2L["f"].Text="";G2L["f"].BackgroundTransparency=1
+G2L["10"]=Instance.new("TextLabel",G2L["f"]);G2L["10"].Active=false;G2L["10"].BorderSizePixel=0;G2L["10"].TextSize=14;G2L["10"].TextXAlignment=Enum.TextXAlignment.Left;G2L["10"].TextYAlignment=Enum.TextYAlignment.Top;G2L["10"].TextWrapped=true;G2L["10"].BackgroundColor3=Color3.fromRGB(255,255,255);G2L["10"].FontFace=Font.new("rbxasset://fonts/families/Inconsolata.json",Enum.FontWeight.Regular,Enum.FontStyle.Normal);G2L["10"].TextColor3=Color3.fromRGB(255,255,255);G2L["10"].BackgroundTransparency=1;G2L["10"].RichText=true;G2L["10"].Size=UDim2.new(1,0,1,0);G2L["10"].BorderColor3=Color3.fromRGB(0,0,0);G2L["10"].Text=""
+G2L["12"]=Instance.new("Frame",G2L["f"]);G2L["12"].Active=false;G2L["12"].BorderSizePixel=0;G2L["12"].BackgroundColor3=Color3.fromRGB(255,255,255);G2L["12"].Size=UDim2.new(0,1,0,17);G2L["12"].BorderColor3=Color3.fromRGB(0,0,0);G2L["12"].Name="cursor"
+G2L["16"]=Instance.new("TextLabel",G2L["clip"]);G2L["16"].BorderSizePixel=0;G2L["16"].TextSize=14;G2L["16"].TextYAlignment=Enum.TextYAlignment.Top;G2L["16"].TextWrapped=false;G2L["16"].BackgroundColor3=Color3.fromRGB(255,255,255);G2L["16"].FontFace=Font.new("rbxasset://fonts/families/Inconsolata.json",Enum.FontWeight.Regular,Enum.FontStyle.Normal);G2L["16"].TextColor3=Color3.fromRGB(150,150,150);G2L["16"].BackgroundTransparency=1;G2L["16"].AutomaticSize=Enum.AutomaticSize.Y;G2L["16"].Size=UDim2.new(0,24,0,0);G2L["16"].BorderColor3=Color3.fromRGB(0,0,0);G2L["16"].Text="1";G2L["16"].Name="lines";G2L["16"].Position=UDim2.new(0.01804,0,0,0)
+G2L["18"]=Instance.new("Frame",G2L["3"]);G2L["18"].Visible=false;G2L["18"].BorderSizePixel=0;G2L["18"].BackgroundColor3=Color3.fromRGB(37,37,37);G2L["18"].Size=UDim2.new(1.062,-32,0.80876,20);G2L["18"].Position=UDim2.new(0,0,0.062,0);G2L["18"].BorderColor3=Color3.fromRGB(0,0,0);G2L["18"].Name="console"
+G2L["out"]=Instance.new("Frame",G2L["18"]);G2L["out"].Active=false;G2L["out"].BorderSizePixel=0;G2L["out"].BackgroundTransparency=1;G2L["out"].ClipsDescendants=true;G2L["out"].Size=UDim2.new(1,-16,1,-41);G2L["out"].Position=UDim2.new(0,0,0,0);G2L["out"].Name="Output"
+G2L["19"]=Instance.new("TextButton",G2L["18"]);G2L["19"].TextColor3=Color3.fromRGB(255,255,255);G2L["19"].BackgroundTransparency=1;G2L["19"].Size=UDim2.new(0.5,-16,0.00759,20);G2L["19"].Text="Toggle";G2L["19"].Name="tog";G2L["19"].Position=UDim2.new(0,0,0.99949,0)
+G2L["1a"]=Instance.new("TextButton",G2L["18"]);G2L["1a"].TextColor3=Color3.fromRGB(255,255,255);G2L["1a"].BackgroundTransparency=1;G2L["1a"].Size=UDim2.new(0.5,-16,0.00759,20);G2L["1a"].Text="Update";G2L["1a"].Name="upd";G2L["1a"].Position=UDim2.new(0.5,0,0.99949,0)
+G2L["ce"]=Instance.new("TextLabel",G2L["2"]);G2L["ce"].BorderSizePixel=0;G2L["ce"].TextSize=14;G2L["ce"].TextXAlignment=Enum.TextXAlignment.Left;G2L["ce"].BackgroundColor3=Color3.fromRGB(255,255,255);G2L["ce"].FontFace=Font.new("rbxasset://fonts/families/SourceSansPro.json",Enum.FontWeight.Regular,Enum.FontStyle.Normal);G2L["ce"].TextColor3=Color3.fromRGB(255,255,255);G2L["ce"].BackgroundTransparency=1;G2L["ce"].Size=UDim2.new(0,300,0,20);G2L["ce"].BorderColor3=Color3.fromRGB(0,0,0);G2L["ce"].Text="  Secret Service Panel";G2L["ce"].Name="title"
+G2L["cf"]=Instance.new("LocalScript",G2L["2"])
+G2L["d0"]=Instance.new("Frame",G2L["2"]);G2L["d0"].BorderSizePixel=0;G2L["d0"].BackgroundColor3=Color3.fromRGB(34,34,34);G2L["d0"].Size=UDim2.new(1,0,0,1);G2L["d0"].Position=UDim2.new(0,0,1,0);G2L["d0"].BorderColor3=Color3.fromRGB(0,0,0);G2L["d0"].Name="outline"
+G2L["d1"]=Instance.new("TextButton",G2L["2"]);G2L["d1"].BorderSizePixel=0;G2L["d1"].TextSize=14;G2L["d1"].AutoButtonColor=false;G2L["d1"].TextColor3=Color3.fromRGB(255,255,255);G2L["d1"].BackgroundColor3=Color3.fromRGB(33,33,33);G2L["d1"].FontFace=Font.new("rbxasset://fonts/families/SourceSansPro.json",Enum.FontWeight.Regular,Enum.FontStyle.Normal);G2L["d1"].BackgroundTransparency=1;G2L["d1"].Size=UDim2.new(0,16,0,16);G2L["d1"].Text="";G2L["d1"].Name="Minimize";G2L["d1"].Position=UDim2.new(1,-36,0,2)
+G2L["d2"]=Instance.new("ImageLabel",G2L["d1"]);G2L["d2"].BackgroundColor3=Color3.fromRGB(255,255,255);G2L["d2"].Image="rbxassetid://5034768003";G2L["d2"].Size=UDim2.new(0,10,0,10);G2L["d2"].BackgroundTransparency=1;G2L["d2"].Position=UDim2.new(0,3,0,3)
+G2L["d3"]=Instance.new("UICorner",G2L["d1"]);G2L["d3"].CornerRadius=UDim.new(0,4)
+G2L["d4"]=Instance.new("LocalScript",G2L["d1"])
+G2L["d5"]=Instance.new("Frame",G2L["d1"]);G2L["d5"].Visible=false;G2L["d5"].BorderSizePixel=0;G2L["d5"].BackgroundColor3=Color3.fromRGB(30,30,30);G2L["d5"].Size=UDim2.new(1,0,1,0);G2L["d5"].BorderColor3=Color3.fromRGB(0,0,0);G2L["d5"].BackgroundTransparency=0.6
+G2L["d6"]=Instance.new("UICorner",G2L["d5"]);G2L["d6"].CornerRadius=UDim.new(0,3)
+G2L["d7"]=Instance.new("ImageLabel",G2L["d5"]);G2L["d7"].BackgroundColor3=Color3.fromRGB(255,255,255);G2L["d7"].Image="rbxassetid://5034768003";G2L["d7"].Size=UDim2.new(0,10,0,10);G2L["d7"].BackgroundTransparency=1;G2L["d7"].Position=UDim2.new(0,3,0,3)
+G2L["d8"]=Instance.new("TextButton",G2L["2"]);G2L["d8"].BorderSizePixel=0;G2L["d8"].TextSize=14;G2L["d8"].AutoButtonColor=false;G2L["d8"].TextColor3=Color3.fromRGB(255,255,255);G2L["d8"].BackgroundColor3=Color3.fromRGB(33,33,33);G2L["d8"].FontFace=Font.new("rbxasset://fonts/families/SourceSansPro.json",Enum.FontWeight.Regular,Enum.FontStyle.Normal);G2L["d8"].BackgroundTransparency=1;G2L["d8"].Size=UDim2.new(0,16,0,16);G2L["d8"].Text="";G2L["d8"].Name="Close";G2L["d8"].Position=UDim2.new(1,-18,0,2)
+G2L["d9"]=Instance.new("ImageLabel",G2L["d8"]);G2L["d9"].BackgroundColor3=Color3.fromRGB(255,255,255);G2L["d9"].Image="rbxassetid://5054663650";G2L["d9"].Size=UDim2.new(0,10,0,10);G2L["d9"].BackgroundTransparency=1;G2L["d9"].Position=UDim2.new(0,3,0,3)
+G2L["da"]=Instance.new("UICorner",G2L["d8"]);G2L["da"].CornerRadius=UDim.new(0,4)
+G2L["db"]=Instance.new("LocalScript",G2L["d8"])
+G2L["dc"]=Instance.new("Frame",G2L["d8"]);G2L["dc"].Visible=false;G2L["dc"].BorderSizePixel=0;G2L["dc"].BackgroundColor3=Color3.fromRGB(30,30,30);G2L["dc"].Size=UDim2.new(1,0,1,0);G2L["dc"].BorderColor3=Color3.fromRGB(0,0,0);G2L["dc"].BackgroundTransparency=0.6
+G2L["dd"]=Instance.new("UICorner",G2L["dc"]);G2L["dd"].CornerRadius=UDim.new(0,3)
+G2L["de"]=Instance.new("ImageLabel",G2L["dc"]);G2L["de"].BackgroundColor3=Color3.fromRGB(255,255,255);G2L["de"].Image="rbxassetid://5054663650";G2L["de"].Size=UDim2.new(0,10,0,10);G2L["de"].BackgroundTransparency=1;G2L["de"].Position=UDim2.new(0,3,0,3)
+G2L["df"]=Instance.new("Frame",G2L["2"]);G2L["df"].Visible=false;G2L["df"].BorderSizePixel=0;G2L["df"].BackgroundColor3=Color3.fromRGB(255,255,255);G2L["df"].Size=UDim2.new(0,500,0,346);G2L["df"].BorderColor3=Color3.fromRGB(0,0,0);G2L["df"].BackgroundTransparency=1
+G2L["e0"]=Instance.new("ImageLabel",G2L["df"]);G2L["e0"].ZIndex=-1;G2L["e0"].BorderSizePixel=0;G2L["e0"].SliceCenter=Rect.new(6,6,25,25);G2L["e0"].ScaleType=Enum.ScaleType.Slice;G2L["e0"].BackgroundColor3=Color3.fromRGB(255,255,255);G2L["e0"].Image="rbxassetid://1427967925";G2L["e0"].TileSize=UDim2.new(0,20,0,20);G2L["e0"].Size=UDim2.new(1,10,1,10);G2L["e0"].BackgroundTransparency=1;G2L["e0"].Name="Outlines";G2L["e0"].Position=UDim2.new(0,-5,0,-5)
+G2L["e1"]=Instance.new("LocalScript",G2L["df"])
+-- ============ ORIGINAL Lib.ScrollBar LOGIC (exact port) ============
+local UIS=game:GetService("UserInputService")
+local mouse=game.Players.LocalPlayer:GetMouse()
+local function checkMouseInGui(gui)
+	if gui==nil then return false end
+	local p=gui.AbsolutePosition
+	local s=gui.AbsoluteSize
+	return mouse.X>=p.X and mouse.X<p.X+s.X and mouse.Y>=p.Y and mouse.Y<p.Y+s.Y
+end
+local function createArrow(size,num,dir)
+	local max=num
+	local af=Instance.new("Frame")
+	af.BackgroundTransparency=1
+	af.Name="Arrow"
+	af.Size=UDim2.new(0,size,0,size)
+	if dir=="up" then
+		for i=1,num do
+			local nl=Instance.new("Frame")
+			nl.BackgroundColor3=Color3.new(220/255,220/255,220/255)
+			nl.BorderSizePixel=0
+			nl.Position=UDim2.new(0,math.floor(size/2)-(i-1),0,math.floor(size/2)+i-math.floor(max/2)-1)
+			nl.Size=UDim2.new(0,i+(i-1),0,1)
+			nl.Parent=af
+		end
+	elseif dir=="down" then
+		for i=1,num do
+			local nl=Instance.new("Frame")
+			nl.BackgroundColor3=Color3.new(220/255,220/255,220/255)
+			nl.BorderSizePixel=0
+			nl.Position=UDim2.new(0,math.floor(size/2)-(i-1),0,math.floor(size/2)-i+math.floor(max/2)+1)
+			nl.Size=UDim2.new(0,i+(i-1),0,1)
+			nl.Parent=af
+		end
+	elseif dir=="left" then
+		for i=1,num do
+			local nl=Instance.new("Frame")
+			nl.BackgroundColor3=Color3.new(220/255,220/255,220/255)
+			nl.BorderSizePixel=0
+			nl.Position=UDim2.new(0,math.floor(size/2)+i-math.floor(max/2)-1,0,math.floor(size/2)-(i-1))
+			nl.Size=UDim2.new(0,1,0,i+(i-1))
+			nl.Parent=af
+		end
+	else
+		for i=1,num do
+			local nl=Instance.new("Frame")
+			nl.BackgroundColor3=Color3.new(220/255,220/255,220/255)
+			nl.BorderSizePixel=0
+			nl.Position=UDim2.new(0,math.floor(size/2)-i+math.floor(max/2)+1,0,math.floor(size/2)-(i-1))
+			nl.Size=UDim2.new(0,1,0,i+(i-1))
+			nl.Parent=af
+		end
+	end
+	return af
+end
+local function newScrollBar(hor)
+	local self={}
+	self.Index=0
+	self.VisibleSpace=0
+	self.TotalSpace=0
+	self.Increment=1
+	self.WheelIncrement=1
+	self.Horizontal=hor
+	self.Connections={}
+	self.Scrolled={Connect=function(f)table.insert(self.Connections,f)end,Fire=function(...)for _,f in next,self.Connections do pcall(f,...)end end}
+	local nf=Instance.new("Frame")
+	nf.Name="ScrollBar"
+	nf.Active=true
+	nf.BackgroundColor3=Color3.fromRGB(40,40,40)
+	nf.BorderSizePixel=0
+	nf.Position=UDim2.new(1,-16,0,0)
+	nf.Size=hor and UDim2.new(1,0,0,16) or UDim2.new(0,16,1,0)
+	nf.Selectable=false
+	nf.ZIndex=2
+	local b1,b2
+	if hor then
+		b1=Instance.new("ImageButton")
+		b1.Name="Left"
+		b1.Size=UDim2.new(0,16,0,16)
+		b1.BackgroundTransparency=1
+		b1.BorderSizePixel=0
+		b1.AutoButtonColor=false
+		b1.ZIndex=3
+		createArrow(16,4,"left").Parent=b1
+		b2=Instance.new("ImageButton")
+		b2.Name="Right"
+		b2.Position=UDim2.new(1,-16,0,0)
+		b2.Size=UDim2.new(0,16,0,16)
+		b2.BackgroundTransparency=1
+		b2.BorderSizePixel=0
+		b2.AutoButtonColor=false
+		b2.ZIndex=3
+		createArrow(16,4,"right").Parent=b2
+	else
+		b1=Instance.new("ImageButton")
+		b1.Name="Up"
+		b1.Size=UDim2.new(0,16,0,16)
+		b1.BackgroundTransparency=1
+		b1.BorderSizePixel=0
+		b1.AutoButtonColor=false
+		b1.ZIndex=3
+		createArrow(16,4,"up").Parent=b1
+		b2=Instance.new("ImageButton")
+		b2.Name="Down"
+		b2.Position=UDim2.new(0,0,1,-16)
+		b2.Size=UDim2.new(0,16,0,16)
+		b2.BackgroundTransparency=1
+		b2.BorderSizePixel=0
+		b2.AutoButtonColor=false
+		b2.ZIndex=3
+		createArrow(16,4,"down").Parent=b2
+	end
+	b1.Parent=nf
+	b2.Parent=nf
+	local stf=Instance.new("ImageButton")
+	stf.BackgroundTransparency=1
+	stf.BorderSizePixel=0
+	if hor then
+		stf.Position=UDim2.new(0,16,0,0)
+		stf.Size=UDim2.new(1,-32,1,0)
+	else
+		stf.Position=UDim2.new(0,0,0,16)
+		stf.Size=UDim2.new(1,0,1,-32)
+	end
+	stf.Parent=nf
+	local thumb=Instance.new("Frame")
+	thumb.BackgroundColor3=Color3.fromRGB(60,60,60)
+	thumb.BorderSizePixel=0
+	thumb.BackgroundTransparency=0.2
+	thumb.Parent=stf
+	self.Gui=nf
+	self.GuiElems={ScrollThumb=thumb,ScrollThumbFrame=stf,Button1=b1,Button2=b2}
+	local function canUp()return self.Index>0 end
+	local function canDown()return self.Index+self.VisibleSpace<self.TotalSpace end
+	local function step(d)
+		if d=="Up" then self.Index=self.Index-self.Increment else self.Index=self.Index+self.Increment end
+		self:Update()
+		self.Scrolled:Fire()
+	end
+	b1.MouseButton1Down:Connect(function()
+		if not canUp() then return end
+		local pressing=true
+		b1.BackgroundTransparency=0.5
+		step("Up")
+		local t=tick()
+		local rel
+		rel=UIS.InputEnded:Connect(function(input)
+			if input.UserInputType==Enum.UserInputType.MouseButton1 or input.UserInputType==Enum.UserInputType.Touch then
+				rel:Disconnect()
+				pressing=false
+				b1.BackgroundTransparency=checkMouseInGui(b1) and 0.8 or 1
+			end
+		end)
+		while pressing do
+			if tick()-t>=0.25 and canUp() then step("Up") end
+			task.wait()
+		end
+	end)
+	b1.InputEnded:Connect(function(input)
+		if input.UserInputType==Enum.UserInputType.MouseButton1 or input.UserInputType==Enum.UserInputType.Touch then
+			b1.BackgroundTransparency=1
+		end
+	end)
+	b2.MouseButton1Down:Connect(function()
+		if not canDown() then return end
+		local pressing=true
+		b2.BackgroundTransparency=0.5
+		step("Down")
+		local t=tick()
+		local rel
+		rel=UIS.InputEnded:Connect(function(input)
+			if input.UserInputType==Enum.UserInputType.MouseButton1 or input.UserInputType==Enum.UserInputType.Touch then
+				rel:Disconnect()
+				pressing=false
+				b2.BackgroundTransparency=checkMouseInGui(b2) and 0.8 or 1
+			end
+		end)
+		while pressing do
+			if tick()-t>=0.25 and canDown() then step("Down") end
+			task.wait()
+		end
+	end)
+	b2.InputEnded:Connect(function(input)
+		if input.UserInputType==Enum.UserInputType.MouseButton1 or input.UserInputType==Enum.UserInputType.Touch then
+			b2.BackgroundTransparency=1
+		end
+	end)
+	thumb.InputBegan:Connect(function(input)
+		if (input.UserInputType==Enum.UserInputType.MouseButton1 or input.UserInputType==Enum.UserInputType.Touch) then
+			local dir=hor and "X" or "Y"
+			local thumbPress=true
+			thumb.BackgroundTransparency=0
+			local mouseOffset=mouse[dir]-thumb.AbsolutePosition[dir]
+			local rel,mv
+			rel=UIS.InputEnded:Connect(function(input2)
+				if input2.UserInputType==Enum.UserInputType.MouseButton1 or input2.UserInputType==Enum.UserInputType.Touch then
+					rel:Disconnect()
+					if mv then mv:Disconnect() end
+					thumb.BackgroundTransparency=0.2
+					thumbPress=false
+				end
+			end)
+			mv=UIS.InputChanged:Connect(function(input2)
+				if (input2.UserInputType==Enum.UserInputType.MouseMovement or input2.UserInputType==Enum.UserInputType.Touch) and thumbPress then
+					local tfSize=stf.AbsoluteSize[dir]-thumb.AbsoluteSize[dir]
+					local pos=mouse[dir]-stf.AbsolutePosition[dir]-mouseOffset
+					if pos>tfSize then pos=tfSize elseif pos<0 then pos=0 end
+					if tfSize>0 and self.TotalSpace-self.VisibleSpace>0 then
+						self:ScrollTo(math.floor(0.5+pos/tfSize*(self.TotalSpace-self.VisibleSpace)))
+					end
+				end
+			end)
+		end
+	end)
+	thumb.InputEnded:Connect(function(input)
+		if input.UserInputType==Enum.UserInputType.MouseMovement or input.UserInputType==Enum.UserInputType.Touch then
+			thumb.BackgroundTransparency=0.2
+		end
+	end)
+	stf.InputBegan:Connect(function(input)
+		if (input.UserInputType==Enum.UserInputType.MouseButton1 or input.UserInputType==Enum.UserInputType.Touch) and not checkMouseInGui(thumb) then
+			local dir=hor and "X" or "Y"
+			local sDir=(mouse[dir]>=thumb.AbsolutePosition[dir]+thumb.AbsoluteSize[dir]) and 1 or 0
+			local function doTick()
+				local scrollSize=self.VisibleSpace-1
+				if sDir==0 and mouse[dir]<thumb.AbsolutePosition[dir] then
+					self:ScrollTo(self.Index-scrollSize)
+				elseif sDir==1 and mouse[dir]>=thumb.AbsolutePosition[dir]+thumb.AbsoluteSize[dir] then
+					self:ScrollTo(self.Index+scrollSize)
+				end
+			end
+			local framePress=true
+			doTick()
+			local t=tick()
+			local rel
+			rel=UIS.InputEnded:Connect(function(input2)
+				if input2.UserInputType==Enum.UserInputType.MouseButton1 or input2.UserInputType==Enum.UserInputType.Touch then
+					rel:Disconnect()
+					framePress=false
+				end
+			end)
+			while framePress do
+				if tick()-t>=0.3 and checkMouseInGui(stf) then doTick() end
+				task.wait()
+			end
+		end
+	end)
+	nf.MouseWheelForward:Connect(function() self:ScrollTo(self.Index-self.WheelIncrement) end)
+	nf.MouseWheelBackward:Connect(function() self:ScrollTo(self.Index+self.WheelIncrement) end)
+	self.GetScrollPercent=function()
+		if self.TotalSpace-self.VisibleSpace<=0 then return 0 end
+		return self.Index/(self.TotalSpace-self.VisibleSpace)
+	end
+	self.ScrollTo=function(ind)
+		self.Index=ind
+		self:Update()
+		self.Scrolled:Fire()
+	end
+	self.Update=function()
+		self.Index=math.clamp(self.Index,0,math.max(0,self.TotalSpace-self.VisibleSpace))
+		if canUp() then
+			for _,v in pairs(b1:GetChildren()) do v.BackgroundTransparency=0 end
+		else
+			b1.BackgroundTransparency=1
+			for _,v in pairs(b1:GetChildren()) do v.BackgroundTransparency=0.5 end
+		end
+		if canDown() then
+			for _,v in pairs(b2:GetChildren()) do v.BackgroundTransparency=0 end
+		else
+			b2.BackgroundTransparency=1
+			for _,v in pairs(b2:GetChildren()) do v.BackgroundTransparency=0.5 end
+		end
+		if not (canUp() or canDown()) then
+			thumb.Visible=false
+		else
+			thumb.Visible=true
+			if hor then
+				thumb.Size=UDim2.new(self.VisibleSpace/self.TotalSpace,0,1,0)
+				if thumb.AbsoluteSize.X<16 then thumb.Size=UDim2.new(0,16,1,0) end
+				local fs=stf.AbsoluteSize.X
+				local bs=thumb.AbsoluteSize.X
+				thumb.Position=UDim2.new(self:GetScrollPercent()*(fs-bs)/fs,0,0,0)
+			else
+				thumb.Size=UDim2.new(1,0,self.VisibleSpace/self.TotalSpace,0)
+				if thumb.AbsoluteSize.Y<16 then thumb.Size=UDim2.new(1,0,0,16) end
+				local fs=stf.AbsoluteSize.Y
+				local bs=thumb.AbsoluteSize.Y
+				thumb.Position=UDim2.new(0,0,self:GetScrollPercent()*(fs-bs)/fs,0)
+			end
+		end
+	end
+	self.SetScrollFrame=function(frame)
+		frame.MouseWheelForward:Connect(function() self:ScrollTo(self.Index-self.WheelIncrement) end)
+		frame.MouseWheelBackward:Connect(function() self:ScrollTo(self.Index+self.WheelIncrement) end)
+	end
+	return self
+end
+-- ============ CONSOLE (exact original logic) ============
+local colorOutput={
+[0]=Color3.new(1,1,1),
+[1]=Color3.new(0.4,0.5,1),
+[2]=Color3.new(1,0.6,0.4),
+[3]=Color3.new(1,0,0)
+}
+local output={}
+local outputMax=1000
+local outputOn=true
+local labels={}
+local scrollV=newScrollBar(false)
+scrollV.Gui.Parent=G2L["18"]
+scrollV.Gui.Size=UDim2.new(0,16,1,-41)
+scrollV.Gui.Position=UDim2.new(1,-16,0,0)
+scrollV:Update()
+local scrollH=newScrollBar(true)
+scrollH.Gui.Parent=G2L["18"]
+scrollH.Gui.Position=UDim2.new(0,0,1,-41)
+scrollH.Gui.Size=UDim2.new(1,-16,0,16)
+scrollH:Update()
+local function refreshConsole()
+	local ySize=G2L["out"].AbsoluteSize.Y
+	local xSize=G2L["out"].AbsoluteSize.X
+	local rows=math.ceil(ySize/18)
+	local maxCols=0
+	for i=1,#output do
+		local len=#output[i].Text
+		if len>maxCols then maxCols=len end
+	end
+	local atBottom=scrollV.Index+scrollV.VisibleSpace>=scrollV.TotalSpace
+	scrollH.VisibleSpace=xSize
+	scrollH.TotalSpace=maxCols*8
+	scrollV.VisibleSpace=math.ceil(ySize/18)
+	scrollV.TotalSpace=#output+1
+	if atBottom then scrollV.Index=scrollV.TotalSpace-scrollV.VisibleSpace end
+	scrollH:Update()
+	scrollV:Update()
+	scrollV.Gui.Visible=scrollV.TotalSpace>scrollV.VisibleSpace
+	scrollH.Gui.Visible=scrollH.TotalSpace>scrollH.VisibleSpace
+	for i=1,rows do
+		local label=labels[i]
+		if not label then
+			label=Instance.new("TextLabel")
+			label.BackgroundTransparency=1
+			label.Font=Enum.Font.SourceSans
+			label.TextXAlignment=Enum.TextXAlignment.Left
+			label.TextColor3=Color3.new(1,1,1)
+			label.TextSize=14
+			label.Parent=G2L["out"]
+			labels[i]=label
+		end
+		label.Position=UDim2.new(0,-scrollH.Index,0,(i-1)*18)
+		label.Size=UDim2.new(1,scrollH.Index,0,18)
+		local msgData=output[i+scrollV.Index]
+		if not msgData then
+			label.Visible=false
+		else
+			label.Text=msgData.Time.." -- "..msgData.Text
+			label.TextColor3=msgData.Color
+			label.Visible=true
+		end
+	end
+	if rows>=0 then
+		for i=rows+1,#labels do
+			labels[i]:Destroy()
+			labels[i]=nil
+		end
+	end
+end
+G2L["out"]:GetPropertyChangedSignal("AbsoluteSize"):Connect(refreshConsole)
+scrollH.Increment=8
+scrollH.WheelIncrement=8
+scrollV.WheelIncrement=3
+scrollV:SetScrollFrame(G2L["out"])
+scrollV.Scrolled:Connect(refreshConsole)
+scrollH.Scrolled:Connect(refreshConsole)
+local function numberWithZero(num)
+	return (num<10 and "0" or "")..num
+end
+local function ConvertTimeStamp(timeStamp)
+	local localTime=timeStamp-os.time()+math.floor(tick())
+	local dayTime=localTime%86400
+	local hour=math.floor(dayTime/3600)
+	dayTime=dayTime-(hour*3600)
+	local minute=math.floor(dayTime/60)
+	dayTime=dayTime-(minute*60)
+	local second=dayTime
+	local h=numberWithZero(hour)
+	local m=numberWithZero(minute)
+	local s=numberWithZero(dayTime)
+	s=string.format("%.2f",s)
+	return string.format("%s:%s:%s",h,m,s)
+end
+local function addOutput(data,norefresh)
+	data.Time=ConvertTimeStamp(data.Time)
+	local lines=string.split(data.Text,"\n")
+	for i=1,#lines do
+		output[#output+1]={
+			Text=lines[i],
+			Color=data.Color,
+			Time=data.Time
+		}
+		if #output>outputMax then
+			table.remove(output,1)
+		end
+	end
+	if not norefresh then refreshConsole() end
+end
+G2L["19"].MouseButton1Click:Connect(function()
+	outputOn=not outputOn
+	addOutput({
+		Text="Console is "..(outputOn and "Enabled" or "Disabled"),
+		Color=Color3.new(1,1,1),
+		Time=tick()
+	},true)
+	refreshConsole()
+end)
+game:GetService("LogService").MessageOut:Connect(function(msg,msgtype)
+	if not outputOn then return end
+	if tostring(msg):lower():find("skid") or tostring(msg):lower():find("f3x") then return end
+	addOutput({Text=msg,Time=tick(),Color=colorOutput[msgtype.Value]},true)
+	refreshConsole()
+end)
+local function getOutput()
+	table.clear(output)
+	local success,allOutput=pcall(function()
+		return game:GetService("LogService"):GetLogHistory()
+	end)
+	if not success or not allOutput then return end
+	local maxMessages=math.min(outputMax,#allOutput)
+	for i=1,maxMessages do
+		local data=allOutput[i]
+		if not data then break end
+		addOutput({Text=data.message,Time=data.timestamp,Color=colorOutput[data.messageType.Value]},true)
+	end
+	refreshConsole()
+end
+coroutine.wrap(function()
+	task.wait(0.5)
+	getOutput()
+end)()
+G2L["1a"].MouseButton1Click:Connect(function()
+	getOutput()
+end)
+local op,ow=print,warn
+print=function(...)local t={}for i=1,select("#",...)do t[i]=tostring(select(i,...))end local s=table.concat(t," ")op(s)addOutput({Text=s,Time=tick(),Color=colorOutput[0]},true)refreshConsole()end
+warn=function(...)local t={}for i=1,select("#",...)do t[i]=tostring(select(i,...))end local s=table.concat(t," ")ow(s)addOutput({Text=s,Time=tick(),Color=colorOutput[2]},true)refreshConsole()end
+local oe=error
+error=function(...)local t={}for i=1,select("#",...)do t[i]=tostring(select(i,...))end local s=table.concat(t," ")addOutput({Text=s,Time=tick(),Color=colorOutput[3]},true)refreshConsole()oe(s)end
+-- ============ EXECUTOR VERTICAL GREY SCROLLBAR ============
+local scrollV2=newScrollBar(false)
+scrollV2.Gui.Parent=G2L["8"]
+scrollV2.Gui.Position=UDim2.new(1,-16,0,0)
+scrollV2.Gui.Size=UDim2.new(0,16,0,265)
+scrollV2.WheelIncrement=3
+scrollV2:Update()
+scrollV2:SetScrollFrame(G2L["clip"])
+local function refreshExec()
+	local lines=G2L["f"].Text:gsub("\r",""):split("\n")
+	scrollV2.VisibleSpace=math.floor(265/14)
+	scrollV2.TotalSpace=#lines+1
+	scrollV2:Update()
+	scrollV2.Gui.Visible=scrollV2.TotalSpace>scrollV2.VisibleSpace
+	local off=-scrollV2.Index*14
+	G2L["f"].Position=UDim2.new(0.07615,0,0,off)
+	G2L["16"].Position=UDim2.new(0.01804,0,0,off)
+end
+scrollV2.Scrolled:Connect(refreshExec)
+G2L["f"]:GetPropertyChangedSignal("Text"):Connect(refreshExec)
+-- ============ TABS / EXEC / HIGHLIGHTER ============
+G2L["4"].MouseButton1Click:Connect(function()G2L["8"].Visible=true G2L["18"].Visible=false end)
+G2L["6"].MouseButton1Click:Connect(function()G2L["8"].Visible=false G2L["18"].Visible=true end)
+G2L["9"].MouseButton1Click:Connect(function()local f,e=loadstring(G2L["f"].Text)if f then local ok,err=pcall(f)if not ok then warn("EXEC ERROR: "..tostring(err))end else warn("EXEC ERROR: "..tostring(e))end end)
+G2L["b"].MouseButton1Click:Connect(function()local f,e=loadstring(G2L["f"].Text)if f then local ok,err=pcall(f)if not ok then warn("EXEC ERROR: "..tostring(err))end else warn("EXEC ERROR: "..tostring(e))end G2L["8"].Visible=false G2L["18"].Visible=true end)
+G2L["d"].MouseButton1Click:Connect(function()G2L["f"].Text='' refreshExec() end)
+task.spawn(function()local highlighter=(function()local h={}local k={lua={"and","break","or","else","elseif","if","then","until","repeat","while","do","for","in","end","local","return","function","export","not"},rbx={"game","workspace","script","math","string","table","task","wait","select","next","Enum","error","warn","tick","assert","shared","loadstring","tonumber","tostring","type","typeof","unpack","print","Instance","CFrame","Vector3","Vector2","Color3","UDim","UDim2","Ray","BrickColor","OverlapParams","RaycastParams","Axes","Random","Region3","Rect","TweenInfo","collectgarbage","utf8","pcall","xpcall","_G","setmetatable","getmetatable","pairs","ipairs"},operators={"#","+","-","*","%","/","^","=","~","<",">",",",".","(",")","{","}","[","]",";",":"}}local c={numbers=Color3.fromRGB(255,198,0),boolean=Color3.fromRGB(255,198,0),operator=Color3.fromRGB(255,255,255),lua=Color3.fromRGB(248,109,124),rbx=Color3.fromRGB(132,214,247),str=Color3.fromRGB(56,241,87),comment=Color3.fromRGB(102,102,102),null=Color3.fromRGB(255,198,0),call=Color3.fromRGB(253,251,172),self_call=Color3.fromRGB(253,251,172),local_color=Color3.fromRGB(235,121,115),function_color=Color3.fromRGB(248,109,124),self_color=Color3.fromRGB(235,121,115),local_property=Color3.fromRGB(97,161,241)}local function cs(kw)local s={}for _,k in ipairs(kw)do s[k]=true end return s end local ls=cs(k.lua)local rs=cs(k.rbx)local os=cs(k.operators)local function gh(t,i)local tk=t[i]if c[tk.."_color"]then return c[tk.."_color"]end if tonumber(tk)then return c.numbers elseif tk=="nil"then return c.null elseif tk:sub(1,2)=="--"then return c.comment elseif os[tk]then return c.operator elseif ls[tk]then return c.lua elseif rs[tk]then return c.rbx elseif tk:sub(1,1)=='"'or tk:sub(1,1)=="'"then return c.str elseif tk=="true"or tk=="false"then return c.boolean end if t[i+1]=="("then if t[i-1]==":"then return c.self_call end return c.call end if t[i-1]=="."then if t[i-2]=="Enum"then return c.rbx end return c.local_property end end function h.run(src)local t={}local ct=""local is=false local ic=false local cp=false for i=1,#src do local ch=src:sub(i,i)if ic then if ch=="\n"and not cp then table.insert(t,ct)table.insert(t,ch)ct=""ic=false elseif src:sub(i-1,i)=="]]"and cp then ct..="]"table.insert(t,ct)ct=""ic=false cp=false else ct=ct..ch end elseif is then if ch==is and src:sub(i-1,i-1)~="\\" or ch=="\n"then ct=ct..ch is=false else ct=ct..ch end else if src:sub(i,i+1)=="--"then table.insert(t,ct)ct="-"ic=true cp=src:sub(i+2,i+3)=="[["elseif ch=='"'or ch=="'"then table.insert(t,ct)ct=ch is=ch elseif os[ch]then table.insert(t,ct)table.insert(t,ch)ct=""elseif ch:match("[%w_]")then ct=ct..ch else table.insert(t,ct)table.insert(t,ch)ct=""end end end table.insert(t,ct)local hl={}for i,tk in ipairs(t)do local escaped=tk:gsub("&","&amp;"):gsub("<","&lt;"):gsub(">","&gt;")local hi=gh(t,i)if hi then table.insert(hl,string.format('<font color="#%s">%s</font>',hi:ToHex(),escaped))else table.insert(hl,escaped)end end return table.concat(hl)end return h end)()G2L["f"]:GetPropertyChangedSignal("Text"):Connect(function()G2L["10"].Text=highlighter.run(G2L["f"].Text)end)end)
+task.spawn(function()function blink()for i=0,1,0.2 do G2L["12"].BackgroundTransparency=i wait(0.05)end for i=1,0,-0.2 do G2L["12"].BackgroundTransparency=i wait(0.05)end end while true do wait()if G2L["f"].Text==''then blink()wait(0.05)else G2L["12"].BackgroundTransparency=0 end end end)
+task.spawn(function()local b=G2L["f"]local c=G2L["12"]local ts=game:GetService("TextService")local function uc()local ca=b.CursorPosition if ca>0 then local st=string.sub(b.Text,1,ca-1)local si=ts:GetTextSize(st,b.TextSize,Enum.Font.Code,Vector2.new(math.huge,math.huge))c.Position=UDim2.new(0,si.X,0,0)end end b:GetPropertyChangedSignal("Text"):Connect(uc)b:GetPropertyChangedSignal("CursorPosition"):Connect(uc)b.Focused:Connect(uc)end)
+task.spawn(function()local tb=G2L["f"]local ll=G2L["16"]tb:GetPropertyChangedSignal("Text"):Connect(function()local l=string.split(tb.Text,"\n")ll.Text=""for i=1,#l do if i==1 then ll.Text=tostring(i)else ll.Text=ll.Text.."\n"..tostring(i)end end end)end)
+task.spawn(function()local s=G2L["cf"]local gui=s.Parent local dragging local dragInput local dragStart local startPos local function update(input)local delta=input.Position-dragStart gui.Position=UDim2.new(startPos.X.Scale,startPos.X.Offset+delta.X,startPos.Y.Scale,startPos.Y.Offset+delta.Y)end gui.InputBegan:Connect(function(input)if input.UserInputType==Enum.UserInputType.MouseButton1 or input.UserInputType==Enum.UserInputType.Touch then dragging=true dragStart=input.Position startPos=gui.Position input.Changed:Connect(function()if input.UserInputState==Enum.UserInputState.End then dragging=false end end)end end)gui.InputChanged:Connect(function(input)if input.UserInputType==Enum.UserInputType.MouseMovement or input.UserInputType==Enum.UserInputType.Touch then dragInput=input end end)UIS.InputChanged:Connect(function(input)if input==dragInput and dragging then update(input)end end)local function clampTopOnly()local vpSize=workspace.CurrentCamera.ViewportSize local pos=gui.Position local rawY=pos.Y.Scale*vpSize.Y+pos.Y.Offset local clampedY=math.max(rawY,0)gui.Position=UDim2.new(pos.X.Scale,pos.X.Offset,0,clampedY)end clampTopOnly()gui:GetPropertyChangedSignal("Position"):Connect(clampTopOnly)end)
+task.spawn(function()local s=G2L["d4"]local tog=false s.Parent.MouseButton1Click:Connect(function()local c=s.Parent.Parent.content local d=c:GetDescendants()if not tog then tog=true s.Parent.ImageLabel.Image='rbxassetid://5060023708's.Parent.Frame.ImageLabel.Image='rbxassetid://5060023708'for _,v in pairs(d)do if v:IsA("GuiObject")then v:SetAttribute("WasVisible",v.Visible)v.Visible=false end end game.TweenService:Create(c,TweenInfo.new(0.2),{Size=UDim2.new(0,500,0,0)}):Play()else tog=false s.Parent.ImageLabel.Image='rbxassetid://5034768003's.Parent.Frame.ImageLabel.Image='rbxassetid://5034768003'local twe=game.TweenService:Create(c,TweenInfo.new(0.2),{Size=UDim2.new(0,500,0,325)})twe:Play()local function a()for _,v in pairs(d)do if v:IsA("GuiObject")then local wv=v:GetAttribute("WasVisible")if wv~=nil then v.Visible=wv end end end end twe.Completed:Connect(a)end if not tog then s.Parent.Parent.outline.Visible=not s.Parent.Parent.outline.Visible else wait(.3)s.Parent.Parent.outline.Visible=not s.Parent.Parent.outline.Visible end end)local f=s.Parent.Frame s.Parent.MouseEnter:Connect(function()f.Visible=not(f.Visible)end)s.Parent.MouseLeave:Connect(function()f.Visible=not(f.Visible)end)end)
+task.spawn(function()local s=G2L["db"]s.Parent.MouseButton1Click:Connect(function()s.Parent.Parent.Parent.Enabled=false end)local f=s.Parent.Frame s.Parent.MouseEnter:Connect(function()f.Visible=not(f.Visible)end)s.Parent.MouseLeave:Connect(function()f.Visible=not(f.Visible)end)end)
+task.spawn(function()local s=G2L["e1"]s.Parent.Visible=true local c=s.Parent.Parent.content c.Changed:Connect(function(p)if(p=='Size')then if c.Size==UDim2.new(0,500,0,325)then s.Parent.Visible=true else s.Parent.Visible=false end end end)end)
+return G2L["1"];
