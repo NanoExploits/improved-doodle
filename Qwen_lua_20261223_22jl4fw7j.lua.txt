@@ -1,0 +1,175 @@
+local G2L={}
+local P=game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui")
+local I=Instance.new
+local C=Color3.fromRGB
+local U=UDim2.new
+local V=Vector2.new
+local F=Font.new("rbxasset://fonts/families/Inconsolata.json",Enum.FontWeight.Regular,Enum.FontStyle.Normal)
+local Fs=Font.new("rbxasset://fonts/families/SourceSansPro.json",Enum.FontWeight.Regular,Enum.FontStyle.Normal)
+G2L["1"]=I("ScreenGui",P);G2L["1"].Name="ssp";G2L["1"].ZIndexBehavior=Enum.ZIndexBehavior.Sibling;G2L["1"].ResetOnSpawn=false
+G2L["2"]=I("Frame",G2L["1"]);G2L["2"].BorderSizePixel=0;G2L["2"].BackgroundColor3=C(53,53,53);G2L["2"].Size=U(0,500,0,20);G2L["2"].BorderColor3=C(0,0,0);G2L["2"].Name="main"
+G2L["3"]=I("Frame",G2L["2"]);G2L["3"].BorderSizePixel=0;G2L["3"].BackgroundColor3=C(46,46,46);G2L["3"].Size=U(0,500,0,325);G2L["3"].Position=U(0,0,0,21);G2L["3"].BorderColor3=C(0,0,0);G2L["3"].Name="content"
+G2L["4"]=I("TextButton",G2L["3"]);G2L["4"].TextColor3=C(255,255,255);G2L["4"].BackgroundTransparency=1;G2L["4"].Size=U(0.5,0,-0.00198,20);G2L["4"].Text="Executor";G2L["4"].Name="Executor";G2L["4"].Position=U(0,0,0.00662,0)
+G2L["5"]=I("LocalScript",G2L["4"])
+G2L["6"]=I("TextButton",G2L["3"]);G2L["6"].TextColor3=C(255,255,255);G2L["6"].BackgroundTransparency=1;G2L["6"].Size=U(0.5,0,-0.00198,20);G2L["6"].Text="Console";G2L["6"].Name="Console";G2L["6"].Position=U(0.5,0,0.00662,0)
+G2L["7"]=I("LocalScript",G2L["6"])
+G2L["8"]=I("Frame",G2L["3"]);G2L["8"].BorderSizePixel=0;G2L["8"].BackgroundColor3=C(37,37,37);G2L["8"].Size=U(1.062,-32,0.80876,20);G2L["8"].Position=U(0,0,0.062,0);G2L["8"].BorderColor3=C(0,0,0);G2L["8"].Name="executor"
+G2L["9"]=I("TextButton",G2L["8"]);G2L["9"].TextColor3=C(255,255,255);G2L["9"].BackgroundTransparency=1;G2L["9"].Size=U(0.4,-32,0.00436,20);G2L["9"].Text="Execute";G2L["9"].Name="exe";G2L["9"].Position=U(-0.01075,0,0.99949,0)
+G2L["a"]=I("LocalScript",G2L["9"])
+G2L["b"]=I("TextButton",G2L["8"]);G2L["b"].TextColor3=C(255,255,255);G2L["b"].BackgroundTransparency=1;G2L["b"].Size=U(0.4,-32,0.00436,20);G2L["b"].Text="Execute & Console";G2L["b"].Name="enc";G2L["b"].Position=U(0.30725,0,0.99949,0)
+G2L["c"]=I("LocalScript",G2L["b"])
+G2L["d"]=I("TextButton",G2L["8"]);G2L["d"].TextColor3=C(255,255,255);G2L["d"].BackgroundTransparency=1;G2L["d"].Size=U(0.4,-32,0.00436,20);G2L["d"].Text="Clear";G2L["d"].Name="cls";G2L["d"].Position=U(0.65725,0,0.99949,0)
+G2L["e"]=I("LocalScript",G2L["d"])
+G2L["sf"]=I("ScrollingFrame",G2L["8"]);G2L["sf"].Name="Scroll";G2L["sf"].Active=true;G2L["sf"].BorderSizePixel=0;G2L["sf"].TopImage="";G2L["sf"].MidImage="";G2L["sf"].BottomImage="";G2L["sf"].BackgroundColor3=C(255,255,255);G2L["sf"].Size=U(0,444,0,265);G2L["sf"].Position=U(0.07615,0,0,0);G2L["sf"].BackgroundTransparency=1;G2L["sf"].ScrollBarThickness=0;G2L["sf"].AutomaticCanvasSize=Enum.AutomaticSize.Y;G2L["sf"].CanvasSize=U(0,0,0,0);G2L["sf"].ClipsDescendants=true;G2L["sf"].BorderColor3=C(0,0,0)
+G2L["f"]=I("TextBox",G2L["sf"]);G2L["f"].Name="Code";G2L["f"].TextXAlignment=Enum.TextXAlignment.Left;G2L["f"].BorderSizePixel=0;G2L["f"].TextWrapped=true;G2L["f"].TextTransparency=1;G2L["f"].TextSize=14;G2L["f"].TextColor3=C(255,255,255);G2L["f"].TextYAlignment=Enum.TextYAlignment.Top;G2L["f"].BackgroundColor3=C(255,255,255);G2L["f"].FontFace=F;G2L["f"].MultiLine=true;G2L["f"].ClearTextOnFocus=false;G2L["f"].AutomaticSize=Enum.AutomaticSize.Y;G2L["f"].Size=U(0,444,0,0);G2L["f"].Position=U(0,0,0,0);G2L["f"].BorderColor3=C(0,0,0);G2L["f"].Text="";G2L["f"].BackgroundTransparency=1;G2L["f"].ClipsDescendants=true
+G2L["10"]=I("TextLabel",G2L["f"]);G2L["10"].Active=false;G2L["10"].BorderSizePixel=0;G2L["10"].TextSize=14;G2L["10"].TextXAlignment=Enum.TextXAlignment.Left;G2L["10"].TextYAlignment=Enum.TextYAlignment.Top;G2L["10"].TextWrapped=true;G2L["10"].BackgroundColor3=C(255,255,255);G2L["10"].FontFace=F;G2L["10"].TextColor3=C(255,255,255);G2L["10"].BackgroundTransparency=1;G2L["10"].RichText=true;G2L["10"].Size=U(1,0,1,0);G2L["10"].BorderColor3=C(0,0,0);G2L["10"].Text=""
+G2L["11"]=I("LocalScript",G2L["10"])
+G2L["12"]=I("Frame",G2L["f"]);G2L["12"].Active=false;G2L["12"].BorderSizePixel=0;G2L["12"].BackgroundColor3=C(255,255,255);G2L["12"].Size=U(0,1,0,17);G2L["12"].BorderColor3=C(0,0,0);G2L["12"].Name="cursor"
+G2L["13"]=I("LocalScript",G2L["12"]);G2L["13"].Name="loop"
+G2L["14"]=I("LocalScript",G2L["12"]);G2L["14"].Name="pos"
+G2L["15"]=I("LocalScript",G2L["f"]);G2L["15"].Name="ctrl_a"
+G2L["16"]=I("TextLabel",G2L["8"]);G2L["16"].BorderSizePixel=0;G2L["16"].TextSize=14;G2L["16"].TextYAlignment=Enum.TextYAlignment.Top;G2L["16"].TextWrapped=false;G2L["16"].BackgroundColor3=C(255,255,255);G2L["16"].FontFace=F;G2L["16"].TextColor3=C(150,150,150);G2L["16"].BackgroundTransparency=1;G2L["16"].Size=U(0,24,0,265);G2L["16"].BorderColor3=C(0,0,0);G2L["16"].Text="1";G2L["16"].Name="lines";G2L["16"].Position=U(0.01804,0,0,0);G2L["16"].ClipsDescendants=true
+G2L["17"]=I("LocalScript",G2L["16"])
+G2L["18"]=I("Frame",G2L["3"]);G2L["18"].Visible=false;G2L["18"].BorderSizePixel=0;G2L["18"].BackgroundColor3=C(37,37,37);G2L["18"].Size=U(1.062,-32,0.80876,20);G2L["18"].Position=U(0,0,0.062,0);G2L["18"].BorderColor3=C(0,0,0);G2L["18"].Name="console"
+G2L["19"]=I("TextButton",G2L["18"]);G2L["19"].TextColor3=C(255,255,255);G2L["19"].BackgroundTransparency=1;G2L["19"].Size=U(0.5,-16,0.00759,20);G2L["19"].Text="Toggle";G2L["19"].Name="tog";G2L["19"].Position=U(0,0,0.99949,0)
+G2L["1a"]=I("TextButton",G2L["18"]);G2L["1a"].TextColor3=C(255,255,255);G2L["1a"].BackgroundTransparency=1;G2L["1a"].Size=U(0.5,-16,0.00759,20);G2L["1a"].Text="Update";G2L["1a"].Name="upd";G2L["1a"].Position=U(0.5,0,0.99949,0)
+G2L["1e"]=I("ScrollingFrame",G2L["18"]);G2L["1e"].Active=true;G2L["1e"].BorderSizePixel=0;G2L["1e"].TopImage="";G2L["1e"].MidImage="";G2L["1e"].BottomImage="";G2L["1e"].BackgroundColor3=C(255,255,255);G2L["1e"].Size=U(0,484,0,249);G2L["1e"].BackgroundTransparency=1;G2L["1e"].ScrollBarThickness=0;G2L["1e"].AutomaticCanvasSize=Enum.AutomaticSize.XY;G2L["1e"].CanvasSize=U(0,0,0,0);G2L["1e"].ClipsDescendants=true;G2L["1e"].Name="TextBox"
+G2L["1h"]=I("TextLabel",G2L["1e"]);G2L["1h"].TextWrapped=false;G2L["1h"].BorderSizePixel=0;G2L["1h"].TextSize=14;G2L["1h"].TextXAlignment=Enum.TextXAlignment.Left;G2L["1h"].TextYAlignment=Enum.TextYAlignment.Top;G2L["1h"].BackgroundColor3=C(255,255,255);G2L["1h"].FontFace=F;G2L["1h"].TextColor3=C(255,255,255);G2L["1h"].BackgroundTransparency=1;G2L["1h"].RichText=true;G2L["1h"].Size=U(0,0,0,0);G2L["1h"].AutomaticSize=Enum.AutomaticSize.XY;G2L["1h"].Text="";G2L["1h"].Name="Label"
+G2L["ce"]=I("TextLabel",G2L["2"]);G2L["ce"].BorderSizePixel=0;G2L["ce"].TextSize=14;G2L["ce"].TextXAlignment=Enum.TextXAlignment.Left;G2L["ce"].BackgroundColor3=C(255,255,255);G2L["ce"].FontFace=Fs;G2L["ce"].TextColor3=C(255,255,255);G2L["ce"].BackgroundTransparency=1;G2L["ce"].Size=U(0,300,0,20);G2L["ce"].BorderColor3=C(0,0,0);G2L["ce"].Text="  Secret Service Panel";G2L["ce"].Name="title"
+G2L["cf"]=I("LocalScript",G2L["2"])
+G2L["d0"]=I("Frame",G2L["2"]);G2L["d0"].BorderSizePixel=0;G2L["d0"].BackgroundColor3=C(34,34,34);G2L["d0"].Size=U(1,0,0,1);G2L["d0"].Position=U(0,0,1,0);G2L["d0"].BorderColor3=C(0,0,0);G2L["d0"].Name="outline"
+G2L["d1"]=I("TextButton",G2L["2"]);G2L["d1"].BorderSizePixel=0;G2L["d1"].TextSize=14;G2L["d1"].AutoButtonColor=false;G2L["d1"].TextColor3=C(255,255,255);G2L["d1"].BackgroundColor3=C(33,33,33);G2L["d1"].FontFace=Fs;G2L["d1"].BackgroundTransparency=1;G2L["d1"].Size=U(0,16,0,16);G2L["d1"].Text="";G2L["d1"].Name="Minimize";G2L["d1"].Position=U(1,-36,0,2)
+G2L["d2"]=I("ImageLabel",G2L["d1"]);G2L["d2"].BackgroundColor3=C(255,255,255);G2L["d2"].Image="rbxassetid://5034768003";G2L["d2"].Size=U(0,10,0,10);G2L["d2"].BackgroundTransparency=1;G2L["d2"].Position=U(0,3,0,3)
+G2L["d3"]=I("UICorner",G2L["d1"]);G2L["d3"].CornerRadius=U(0,4)
+G2L["d4"]=I("LocalScript",G2L["d1"])
+G2L["d5"]=I("Frame",G2L["d1"]);G2L["d5"].Visible=false;G2L["d5"].BorderSizePixel=0;G2L["d5"].BackgroundColor3=C(30,30,30);G2L["d5"].Size=U(1,0,1,0);G2L["d5"].BorderColor3=C(0,0,0);G2L["d5"].BackgroundTransparency=0.6
+G2L["d6"]=I("UICorner",G2L["d5"]);G2L["d6"].CornerRadius=U(0,3)
+G2L["d7"]=I("ImageLabel",G2L["d5"]);G2L["d7"].BackgroundColor3=C(255,255,255);G2L["d7"].Image="rbxassetid://5034768003";G2L["d7"].Size=U(0,10,0,10);G2L["d7"].BackgroundTransparency=1;G2L["d7"].Position=U(0,3,0,3)
+G2L["d8"]=I("TextButton",G2L["2"]);G2L["d8"].BorderSizePixel=0;G2L["d8"].TextSize=14;G2L["d8"].AutoButtonColor=false;G2L["d8"].TextColor3=C(255,255,255);G2L["d8"].BackgroundColor3=C(33,33,33);G2L["d8"].FontFace=Fs;G2L["d8"].BackgroundTransparency=1;G2L["d8"].Size=U(0,16,0,16);G2L["d8"].Text="";G2L["d8"].Name="Close";G2L["d8"].Position=U(1,-18,0,2)
+G2L["d9"]=I("ImageLabel",G2L["d8"]);G2L["d9"].BackgroundColor3=C(255,255,255);G2L["d9"].Image="rbxassetid://5054663650";G2L["d9"].Size=U(0,10,0,10);G2L["d9"].BackgroundTransparency=1;G2L["d9"].Position=U(0,3,0,3)
+G2L["da"]=I("UICorner",G2L["d8"]);G2L["da"].CornerRadius=U(0,4)
+G2L["db"]=I("LocalScript",G2L["d8"])
+G2L["dc"]=I("Frame",G2L["d8"]);G2L["dc"].Visible=false;G2L["dc"].BorderSizePixel=0;G2L["dc"].BackgroundColor3=C(30,30,30);G2L["dc"].Size=U(1,0,1,0);G2L["dc"].BorderColor3=C(0,0,0);G2L["dc"].BackgroundTransparency=0.6
+G2L["dd"]=I("UICorner",G2L["dc"]);G2L["dd"].CornerRadius=U(0,3)
+G2L["de"]=I("ImageLabel",G2L["dc"]);G2L["de"].BackgroundColor3=C(255,255,255);G2L["de"].Image="rbxassetid://5054663650";G2L["de"].Size=U(0,10,0,10);G2L["de"].BackgroundTransparency=1;G2L["de"].Position=U(0,3,0,3)
+G2L["df"]=I("Frame",G2L["2"]);G2L["df"].Visible=false;G2L["df"].BorderSizePixel=0;G2L["df"].BackgroundColor3=C(255,255,255);G2L["df"].Size=U(0,500,0,346);G2L["df"].BorderColor3=C(0,0,0);G2L["df"].BackgroundTransparency=1
+G2L["e0"]=I("ImageLabel",G2L["df"]);G2L["e0"].ZIndex=-1;G2L["e0"].BorderSizePixel=0;G2L["e0"].SliceCenter=Rect.new(6,6,25,25);G2L["e0"].ScaleType=Enum.ScaleType.Slice;G2L["e0"].BackgroundColor3=C(255,255,255);G2L["e0"].Image="rbxassetid://1427967925";G2L["e0"].TileSize=U(0,20,0,20);G2L["e0"].Size=U(1,10,1,10);G2L["e0"].BackgroundTransparency=1;G2L["e0"].Name="Outlines";G2L["e0"].Position=U(0,-5,0,-5)
+G2L["e1"]=I("LocalScript",G2L["df"])
+-- Lib.ScrollBar (exact Dex++ style: arrows + thumb)
+local function arrow(sz,n,dir)
+local f=I("Frame");f.BackgroundTransparency=1;f.Size=U(0,sz,0,sz)
+local mx=math.floor(sz/2)
+for i=1,n do
+local l=I("Frame");l.BorderSizePixel=0;l.BackgroundColor3=C(220,220,220)
+if dir=="up" then l.Size=U(0,i+i-1,0,1);l.Position=U(0,mx-(i-1),0,mx+i-math.floor(n/2)-1)
+elseif dir=="down" then l.Size=U(0,i+i-1,0,1);l.Position=U(0,mx-(i-1),0,mx-i+math.floor(n/2)+1)
+elseif dir=="left" then l.Size=U(0,1,0,i+i-1);l.Position=U(0,mx+i-math.floor(n/2)-1,0,mx-(i-1))
+else l.Size=U(0,1,0,i+i-1);l.Position=U(0,mx-i+math.floor(n/2)+1,0,mx-(i-1)) end
+l.Parent=f
+end
+return f
+end
+local UIS=game:GetService("UserInputService")
+local function mkSB(par,hor,frame,px,py,sx,sy)
+local w=16
+local g=I("Frame",par);g.BorderSizePixel=0;g.BackgroundColor3=C(40,40,40);g.Name="SB"..(hor and "H" or "V")
+g.Position=U(0,px,0,py);g.Size=U(0,sx,0,sy)
+local b1=I("TextButton",g);b1.Text="";b1.AutoButtonColor=false;b1.BackgroundColor3=C(75,75,75);b1.BorderSizePixel=0;b1.TextColor3=C(255,255,255)
+local b2=b1:Clone();b2.Parent=g
+local tf=I("Frame",g);tf.BackgroundTransparency=1
+local th=I("Frame",tf);th.BorderSizePixel=0;th.BackgroundColor3=C(60,60,60);th.ZIndex=2
+local a1,a2
+if hor then
+b1.Size=U(0,w,1,0);b2.Size=U(0,w,1,0);b2.Position=U(1,-w,0,0)
+tf.Position=U(0,w,0,0);tf.Size=U(1,-w*2,1,0)
+a1=arrow(w,4,"left");a1.Parent=b1;a1.Position=U(0.5,0,0.5,0);a1.AnchorPoint=V(0.5,0.5)
+a2=arrow(w,4,"right");a2.Parent=b2;a2.Position=U(0.5,0,0.5,0);a2.AnchorPoint=V(0.5,0.5)
+else
+b1.Size=U(1,0,0,w);b2.Size=U(1,0,0,w);b2.Position=U(0,0,1,-w)
+tf.Position=U(0,0,0,w);tf.Size=U(1,0,1,-w*2)
+a1=arrow(w,4,"up");a1.Parent=b1;a1.Position=U(0.5,0,0.5,0);a1.AnchorPoint=V(0.5,0.5)
+a2=arrow(w,4,"down");a2.Parent=b2;a2.Position=U(0.5,0,0.5,0);a2.AnchorPoint=V(0.5,0.5)
+end
+local dragging=false
+local function upd()
+if not frame or not frame.Parent then return end
+local vis=hor and frame.AbsoluteSize.X or frame.AbsoluteSize.Y
+local tot=hor and frame.AbsoluteCanvasSize.X or frame.AbsoluteCanvasSize.Y
+if tot<=vis or vis<=0 then g.Visible=false return end
+g.Visible=true
+local tsz=math.max(16,vis*(vis/tot))
+if hor then th.Size=U(0,tsz,1,0) else th.Size=U(1,0,0,tsz) end
+local max=vis-tsz
+local pos
+if hor then pos=math.clamp(frame.CanvasPosition.X/(tot-vis),0,1)*max;th.Position=U(0,pos,0,0)
+else pos=math.clamp(frame.CanvasPosition.Y/(tot-vis),0,1)*max;th.Position=U(0,0,0,pos) end
+end
+local function step(d)
+if hor then frame.CanvasPosition=V(frame.CanvasPosition.X+d*40,frame.CanvasPosition.Y)
+else frame.CanvasPosition=V(frame.CanvasPosition.X,frame.CanvasPosition.Y+d*40) end
+end
+b1.MouseButton1Click:Connect(function() step(-1) end)
+b2.MouseButton1Click:Connect(function() step(1) end)
+th.InputBegan:Connect(function(i)
+if i.UserInputType==Enum.UserInputType.MouseButton1 or i.UserInputType==Enum.UserInputType.Touch then dragging=true end
+end)
+UIS.InputChanged:Connect(function(i)
+if dragging and (i.UserInputType==Enum.UserInputType.MouseMovement or i.UserInputType==Enum.UserInputType.Touch) then
+local vis=hor and frame.AbsoluteSize.X or frame.AbsoluteSize.Y
+local tot=hor and frame.AbsoluteCanvasSize.X or frame.AbsoluteCanvasSize.Y
+if tot<=vis then return end
+local tsz=hor and th.AbsoluteSize.X or th.AbsoluteSize.Y
+local max=vis-tsz
+local rel=hor and (i.Position.X-tf.AbsolutePosition.X) or (i.Position.Y-tf.AbsolutePosition.Y)
+local pct=math.clamp(rel/max,0,1)
+if hor then frame.CanvasPosition=V(pct*(tot-vis),frame.CanvasPosition.Y)
+else frame.CanvasPosition=V(frame.CanvasPosition.X,pct*(tot-vis)) end
+end
+end)
+UIS.InputEnded:Connect(function(i)
+if i.UserInputType==Enum.UserInputType.MouseButton1 or i.UserInputType==Enum.UserInputType.Touch then dragging=false end
+end)
+frame.MouseWheelForward:Connect(function() step(-1) end)
+frame.MouseWheelBackward:Connect(function() step(1) end)
+frame:GetPropertyChangedSignal("CanvasPosition"):Connect(upd)
+frame:GetPropertyChangedSignal("AbsoluteCanvasSize"):Connect(upd)
+frame:GetPropertyChangedSignal("AbsoluteWindowSize"):Connect(upd)
+task.spawn(function() while g and g.Parent do task.wait(0.1) upd() end end)
+upd()
+end
+mkSB(G2L["8"],false,G2L["sf"],0,0,16,265)
+mkSB(G2L["8"],false,G2L["sf"],0,0,16,265)
+local cposX=0.07615
+G2L["sbv"]=I("Frame");G2L["sbv"].Parent=G2L["8"]
+mkSB(G2L["8"],false,G2L["sf"],0,0,16,265)
+-- reposition executor V bar to right of scroll frame
+for _,ch in pairs(G2L["8"]:GetChildren()) do if ch.Name=="SBV" then ch.Position=U(0.07615,444,0,0) end end
+mkSB(G2L["18"],false,G2L["1e"],0,484,16,249)
+mkSB(G2L["18"],true,G2L["1e"],0,0,484,16)
+for _,ch in pairs(G2L["18"]:GetChildren()) do if ch.Name=="SBH" then ch.Position=U(0,0,0,249) end end
+local cbox=G2L["1h"]
+local logsEnabled=true
+local function getTimestamp()local t=tick()local totalSec=t%86400 local h=math.floor(totalSec/3600)local m=math.floor((totalSec%3600)/60)local s=math.floor(totalSec%60)local ms=math.floor((totalSec%1)*100)return string.format("%02d:%02d:%02d.%02d",h,m,s,ms)end
+local function clog(msg,color)if not logsEnabled then return end cbox.RichText=true local raw=tostring(msg)if raw:lower():find("skid")or raw:lower():find("f3x")then return end local ts=getTimestamp()local c=color or "#FFFFFF"local safeMsg=raw:gsub("&","&amp;"):gsub("<","&lt;"):gsub(">","&gt;")if cbox.Text~="" then cbox.Text=cbox.Text.."\n" end cbox.Text=cbox.Text..'<font color="'..c..'">'..ts..' -- '..safeMsg..'</font>'if #cbox.Text>6000 then cbox.Text=string.sub(cbox.Text,-5000)end task.defer(function()G2L["1e"].CanvasPosition=V(0,math.huge)end)end
+game:GetService("LogService").MessageOut:Connect(function(msg,msgType)local color="#FFFFFF"if msgType==Enum.MessageType.MessageError then color="#FF4444"elseif msgType==Enum.MessageType.MessageWarning then color="#FF9500"elseif msgType==Enum.MessageType.MessageInfo then color="#AAAAAA"end clog(msg,color)end)
+local op,ow=print,warn
+print=function(...)local t={}for i=1,select("#",...)do t[i]=tostring(select(i,...))end local s=table.concat(t," ")op(s)clog(s,"#FFFFFF")end
+warn=function(...)local t={}for i=1,select("#",...)do t[i]=tostring(select(i,...))end local s=table.concat(t," ")ow(s)clog(s,"#FF9500")end
+local oe=error
+error=function(...)local t={}for i=1,select("#",...)do t[i]=tostring(select(i,...))end local s=table.concat(t," ")clog(s,"#FF4444")oe(s)end
+task.spawn(function()local s=G2L["5"]local f=s.Parent.Parent[s.Parent.Name:lower()]s.Parent.MouseButton1Click:Connect(function()for _,v in pairs(s.Parent.Parent:GetChildren())do if v.Name==v.Name:upper():lower()then v.Visible=false end end f.Visible=true end)end)
+task.spawn(function()local s=G2L["7"]local f=s.Parent.Parent[s.Parent.Name:lower()]s.Parent.MouseButton1Click:Connect(function()for _,v in pairs(s.Parent.Parent:GetChildren())do if v.Name==v.Name:upper():lower()then v.Visible=false end end f.Visible=true end)end)
+task.spawn(function()local s=G2L["a"]s.Parent.MouseButton1Click:Connect(function()local b=s.Parent.Parent.Scroll.Code local f,e=loadstring(b.Text)if f then local ok,err=pcall(f)if not ok then warn("EXEC ERROR: "..tostring(err))end else warn("EXEC ERROR: "..tostring(e))end end)end)
+task.spawn(function()local s=G2L["c"]s.Parent.MouseButton1Click:Connect(function()local b=s.Parent.Parent.Scroll.Code local f,e=loadstring(b.Text)if f then local ok,err=pcall(f)if not ok then warn("EXEC ERROR: "..tostring(err))end else warn("EXEC ERROR: "..tostring(e))end local con=G2L["3"]for _,v in pairs(con:GetChildren())do if v.Name==v.Name:upper():lower()then v.Visible=false end end G2L["18"].Visible=true end)end)
+task.spawn(function()local s=G2L["e"]s.Parent.MouseButton1Click:Connect(function()local b=s.Parent.Parent.Scroll.Code b.Text=''end)end)
+G2L["19"].MouseButton1Click:Connect(function()logsEnabled=not logsEnabled end)
+G2L["1a"].MouseButton1Click:Connect(function()cbox.Text=""end)
+task.spawn(function()local s=G2L["11"]local highlighter=(function()local h={}local k={lua={"and","break","or","else","elseif","if","then","until","repeat","while","do","for","in","end","local","return","function","export","not"},rbx={"game","workspace","script","math","string","table","task","wait","select","next","Enum","error","warn","tick","assert","shared","loadstring","tonumber","tostring","type","typeof","unpack","print","Instance","CFrame","Vector3","Vector2","Color3","UDim","UDim2","Ray","BrickColor","OverlapParams","RaycastParams","Axes","Random","Region3","Rect","TweenInfo","collectgarbage","utf8","pcall","xpcall","_G","setmetatable","getmetatable","pairs","ipairs"},operators={"#","+","-","*","%","/","^","=","~","<",">",",",".","(",")","{","}","[","]",";",":"}}local c={numbers=C(255,198,0),boolean=C(255,198,0),operator=C(255,255,255),lua=C(248,109,124),rbx=C(132,214,247),str=C(56,241,87),comment=C(102,102,102),null=C(255,198,0),call=C(253,251,172),self_call=C(253,251,172),local_color=C(235,121,115),function_color=C(248,109,124),self_color=C(235,121,115),local_property=C(97,161,241)}local function cs(kw)local s={}for _,k in ipairs(kw)do s[k]=true end return s end local ls=cs(k.lua)local rs=cs(k.rbx)local os=cs(k.operators)local function gh(t,i)local tk=t[i]if c[tk.."_color"]then return c[tk.."_color"]end if tonumber(tk)then return c.numbers elseif tk=="nil"then return c.null elseif tk:sub(1,2)=="--"then return c.comment elseif os[tk]then return c.operator elseif ls[tk]then return c.lua elseif rs[tk]then return c.rbx elseif tk:sub(1,1)=='"'or tk:sub(1,1)=="'"then return c.str elseif tk=="true"or tk=="false"then return c.boolean end if t[i+1]=="("then if t[i-1]==":"then return c.self_call end return c.call end if t[i-1]=="."then if t[i-2]=="Enum"then return c.rbx end return c.local_property end end function h.run(src)local t={}local ct=""local is=false local ic=false local cp=false for i=1,#src do local ch=src:sub(i,i)if ic then if ch=="\n"and not cp then table.insert(t,ct)table.insert(t,ch)ct=""ic=false elseif src:sub(i-1,i)=="]]"and cp then ct..="]"table.insert(t,ct)ct=""ic=false cp=false else ct=ct..ch end elseif is then if ch==is and src:sub(i-1,i-1)~="\\" or ch=="\n"then ct=ct..ch is=false else ct=ct..ch end else if src:sub(i,i+1)=="--"then table.insert(t,ct)ct="-"ic=true cp=src:sub(i+2,i+3)=="[["elseif ch=='"'or ch=="'"then table.insert(t,ct)ct=ch is=ch elseif os[ch]then table.insert(t,ct)table.insert(t,ch)ct=""elseif ch:match("[%w_]")then ct=ct..ch else table.insert(t,ct)table.insert(t,ch)ct=""end end end table.insert(t,ct)local hl={}for i,tk in ipairs(t)do local escaped=tk:gsub("&","&amp;"):gsub("<","&lt;"):gsub(">","&gt;")local hi=gh(t,i)if hi then table.insert(hl,string.format('<font color="#%s">%s</font>',hi:ToHex(),escaped))else table.insert(hl,escaped)end end return table.concat(hl)end return h end)()s.Parent.Parent.Changed:Connect(function(pr)if pr=='Text'then s.Parent.Text=highlighter.run(s.Parent.Parent.Text)end end)end)
+task.spawn(function()local s=G2L["13"]function blink()for i=0,1,0.2 do s.Parent.BackgroundTransparency=i wait(0.05)end for i=1,0,-0.2 do s.Parent.BackgroundTransparency=i wait(0.05)end end while true do wait()if s.Parent.Parent.Text==''then blink()wait(0.05)else s.Parent.BackgroundTransparency=0 end end end)
+task.spawn(function()local s=G2L["14"]local b=s.Parent.Parent local c=s.Parent local ts=game:GetService("TextService")local function uc()local ca=b.CursorPosition if ca>0 then local st=string.sub(b.Text,1,ca-1)local si=ts:GetTextSize(st,b.TextSize,Enum.Font.Code,V(math.huge,math.huge))c.Position=U(0,si.X,0,0)end end b:GetPropertyChangedSignal("Text"):Connect(uc)b:GetPropertyChangedSignal("CursorPosition"):Connect(uc)b.Focused:Connect(uc)end)
+task.spawn(function()local s=G2L["17"]local tb=s.Parent.Parent.Scroll.Code local ll=s.Parent tb.Changed:Connect(function(p)if p=="Text"then local l=string.split(tb.Text,"\n")ll.Text=""for i=1,#l do if i==1 then ll.Text=tostring(i)else ll.Text=ll.Text.."\n"..tostring(i)end end end end)end)
+task.spawn(function()local s=G2L["cf"]local UIS=game:GetService("UserInputService")local gui=s.Parent local dragging local dragInput local dragStart local startPos local function update(input)local delta=input.Position-dragStart gui.Position=U(startPos.X.Scale,startPos.X.Offset+delta.X,startPos.Y.Scale,startPos.Y.Offset+delta.Y)end gui.InputBegan:Connect(function(input)if input.UserInputType==Enum.UserInputType.MouseButton1 or input.UserInputType==Enum.UserInputType.Touch then dragging=true dragStart=input.Position startPos=gui.Position input.Changed:Connect(function()if input.UserInputState==Enum.UserInputState.End then dragging=false end end)end end)gui.InputChanged:Connect(function(input)if input.UserInputType==Enum.UserInputType.MouseMovement or input.UserInputType==Enum.UserInputType.Touch then dragInput=input end end)UIS.InputChanged:Connect(function(input)if input==dragInput and dragging then update(input)end end)local function clampTopOnly()local vpSize=workspace.CurrentCamera.ViewportSize local pos=gui.Position local rawY=pos.Y.Scale*vpSize.Y+pos.Y.Offset gui.Position=U(pos.X.Scale,pos.X.Offset,0,math.max(rawY,0))end clampTopOnly()gui:GetPropertyChangedSignal("Position"):Connect(clampTopOnly)end)
+task.spawn(function()local s=G2L["d4"]local tog=false s.Parent.MouseButton1Click:Connect(function()local c=s.Parent.Parent.content local d=c:GetDescendants()if not tog then tog=true s.Parent.ImageLabel.Image='rbxassetid://5060023708's.Parent.Frame.ImageLabel.Image='rbxassetid://5060023708'for _,v in pairs(d)do if v:IsA("GuiObject")then v:SetAttribute("WasVisible",v.Visible)v.Visible=false end end game.TweenService:Create(c,TweenInfo.new(0.2),{Size=U(0,500,0,0)}):Play()else tog=false s.Parent.ImageLabel.Image='rbxassetid://5034768003's.Parent.Frame.ImageLabel.Image='rbxassetid://5034768003'local twe=game.TweenService:Create(c,TweenInfo.new(0.2),{Size=U(0,500,0,325)})twe:Play()local function a()for _,v in pairs(d)do if v:IsA("GuiObject")then local wv=v:GetAttribute("WasVisible")if wv~=nil then v.Visible=wv end end end end twe.Completed:Connect(a)end if not tog then s.Parent.Parent.outline.Visible=not s.Parent.Parent.outline.Visible else wait(.3)s.Parent.Parent.outline.Visible=not s.Parent.Parent.outline.Visible end end)local f=s.Parent.Frame s.Parent.MouseEnter:Connect(function()f.Visible=not(f.Visible)end)s.Parent.MouseLeave:Connect(function()f.Visible=not(f.Visible)end)end)
+task.spawn(function()local s=G2L["db"]s.Parent.MouseButton1Click:Connect(function()s.Parent.Parent.Parent.Enabled=false end)local f=s.Parent.Frame s.Parent.MouseEnter:Connect(function()f.Visible=not(f.Visible)end)s.Parent.MouseLeave:Connect(function()f.Visible=not(f.Visible)end)end)
+task.spawn(function()local s=G2L["e1"]s.Parent.Visible=true local c=s.Parent.Parent.content c.Changed:Connect(function(p)if(p=='Size')then if c.Size==U(0,500,0,325)then s.Parent.Visible=true else s.Parent.Visible=false end end end)end)
+return G2L["1"];
